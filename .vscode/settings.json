@@ -1,0 +1,4 @@
+{
+  "markdown.marp.themes": ["./tools/deck.css"],
+  "markdown.marp.exportType": "pptx"
+}
